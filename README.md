@@ -1,0 +1,91 @@
+<div align="center">
+
+<a href="https://xrbazaar.com/mikeblackhat">
+  <img src="./assets/banner.svg" alt="Mikeblackhat — Full-stack Dev | AI Creator | AR/VR | Cybersecurity" width="100%" />
+</a>
+
+<br />
+<br />
+
+<a href="https://xrbazaar.com/mikeblackhat">
+  <img src="https://img.shields.io/badge/XR%20Portfolio-xrbazaar.com-0EA5E9?style=for-the-badge&logo=meta&logoColor=white" alt="XR Portfolio" />
+</a>
+<a href="https://x.com/mikeblackhat">
+  <img src="https://img.shields.io/badge/X-@mikeblackhat-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+</a>
+<img src="https://img.shields.io/badge/Studio-ByteCraft%20Studio-6366F1?style=for-the-badge" alt="ByteCraft Studio" />
+<img src="https://img.shields.io/badge/Location-Per%C3%BA-10B981?style=for-the-badge" alt="Perú" />
+
+</div>
+
+---
+
+### Hey, I'm Mike (`@mikeblackhat`) 👋
+
+I'm a **Full-Stack Developer, AI Creator, AR/VR Builder, and Cybersecurity enthusiast** based in **Perú**, building products and interactive experiences at **ByteCraft Studio**.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Full-Stack Engineering</h4>
+      <p>End-to-end web &amp; mobile products with <strong>TypeScript, React, Next.js, Node.js, Python, Java &amp; PHP</strong> — from institutional platforms to real-time apps.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎮 Interactive Web Games &amp; 3D</h4>
+      <p>High-FPS browser games and physics sandboxes powered by <strong>HTML5 Canvas, Three.js, WebGL/GLSL &amp; Matter.js</strong>, shipped to Vercel and Sekai.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🥽 AR / VR &amp; Spatial Effects</h4>
+      <p>Interactive camera effects and mini-games built with <strong>TikTok Effect House</strong> and spatial tools — showcased on <a href="https://xrbazaar.com/mikeblackhat">XR Bazaar</a>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 AI Creation &amp; Cybersecurity</h4>
+      <p>Exploring generative AI workflows, autonomous developer tooling, reverse engineering, and secure-by-design application architecture.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,vite,nodejs,express,python,java,spring,php,postgres,firebase,docker,git,linux&perline=9&theme=dark" alt="Tech Stack Icons" />
+
+</div>
+
+---
+
+### 🚀 Featured Public Projects
+
+| Project | Description | Stack | Live |
+| :--- | :--- | :--- | :---: |
+| **[battlecats-web](https://github.com/mikeblackhat/battlecats-web)** | Web tactical tower-defense battle game recreation | `TypeScript` · `Vite` | [Play ↗](https://battlecats-web-omega.vercel.app) |
+| **[subway-dash-3d](https://github.com/mikeblackhat/subway-dash-3d)** | Endless 3D runner game built for the browser | `HTML5` · `3D` · `JS` | [Play ↗](https://sekai-subway-dash-subwayrunner-shar.vercel.app) |
+| **[perfect-sandwich-sekai](https://github.com/mikeblackhat/perfect-sandwich-sekai)** | Physics-based stacking mini-game built for Sekai | `HTML5` · `Matter.js` | [Play ↗](https://perfect-sandwich-game.vercel.app) |
+| **[shaderTest](https://github.com/mikeblackhat/shaderTest)** | Real-time WebGL &amp; fragment shader visual experiments | `WebGL` · `GLSL` | [Demo ↗](https://shadertest.vercel.app) |
+| **[spaceDefender](https://github.com/mikeblackhat/spaceDefender)** | Retro-inspired HTML5 Canvas arcade space shooter | `JavaScript` · `Canvas` | [Play ↗](https://spacedefender-ten.vercel.app) |
+| **[dontgetcaught-sekai](https://github.com/mikeblackhat/dontgetcaught-sekai)** | Stealth &amp; timing interactive browser mini-game | `HTML5` · `JavaScript` | [Repo ↗](https://github.com/mikeblackhat/dontgetcaught-sekai) |
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="./assets/stats.svg" alt="Mikeblackhat GitHub Engineering Snapshot and Top Languages" width="840" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=mikeblackhat&background=0B0F17&border=1E293B&stroke=1E293B&ring=38BDF8&fire=22D3EE&currStreakNum=F8FAFC&sideNums=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=14" alt="Mikeblackhat GitHub Streak" />
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Crafted with precision &amp; curiosity · <strong>ByteCraft Studio</strong> · Perú 🇵🇪</sub>
+</div>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Mikeblackhat — Full-stack Dev, AI Creator, AR/VR, Cybersecurity">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#0d1321" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.45" />
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="18%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-indigo" cx="86%" cy="72%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid-pattern" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="1196" height="316" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Background layers -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg-grad)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid-pattern)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-cyan)" />
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-indigo)" />
+
+    <!-- Top glowing accent hairline -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-grad)" opacity="0.85" />
+
+    <!-- Terminal top bar -->
+    <rect x="0" y="3" width="1200" height="41" fill="#070b12" fill-opacity="0.75" />
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#1e293b" stroke-width="1" />
+
+    <!-- Window controls -->
+    <circle cx="30" cy="24" r="5.5" fill="#f43f5e" fill-opacity="0.85" />
+    <circle cx="48" cy="24" r="5.5" fill="#f59e0b" fill-opacity="0.85" />
+    <circle cx="66" cy="24" r="5.5" fill="#10b981" fill-opacity="0.85" />
+
+    <!-- Terminal path -->
+    <text x="90" y="28" fill="#64748b" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" letter-spacing="0.4">
+      mikeblackhat<tspan fill="#38bdf8">@</tspan>bytecraft<tspan fill="#475569">:</tspan><tspan fill="#94a3b8">~/profile</tspan>
+    </text>
+
+    <!-- Status pill -->
+    <rect x="972" y="12" width="198" height="24" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <circle cx="988" cy="24" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="1000" y="28" fill="#cbd5e1" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="0.6">
+      ONLINE · PERÚ · UTC-5
+    </text>
+
+    <!-- Left Hero Content -->
+    <!-- Role eyebrow pill -->
+    <rect x="52" y="72" width="424" height="27" rx="13.5" fill="#0f172a" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+    <text x="264" y="90" fill="#38bdf8" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1" text-anchor="middle">
+      FULL-STACK DEV · AI CREATOR · AR/VR · CYBERSEC
+    </text>
+
+    <!-- Display Name -->
+    <text x="50" y="164" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">
+      MIKE<tspan fill="url(#accent-grad)">BLACKHAT</tspan>
+    </text>
+
+    <!-- Tagline -->
+    <text x="53" y="202" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+      Crafting interactive web games, AI-powered apps &amp; immersive XR worlds.
+    </text>
+
+    <!-- Bottom highlight chips -->
+    <g font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="52" y="236" width="158" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="69" cy="252" r="3.5" fill="#38bdf8" />
+      <text x="81" y="256" fill="#e2e8f0">ByteCraft Studio</text>
+
+      <rect x="220" y="236" width="144" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="237" cy="252" r="3.5" fill="#22d3ee" />
+      <text x="249" y="256" fill="#e2e8f0">WebGL &amp; HTML5</text>
+
+      <rect x="374" y="236" width="166" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="391" cy="252" r="3.5" fill="#818cf8" />
+      <text x="403" y="256" fill="#e2e8f0">AR / Effect House</text>
+
+      <rect x="550" y="236" width="140" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="567" cy="252" r="3.5" fill="#10b981" />
+      <text x="579" y="256" fill="#e2e8f0">AI &amp; Security</text>
+    </g>
+
+    <!-- Right Code Card -->
+    <rect x="748" y="72" width="404" height="206" rx="12" fill="#070b12" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="748" y="72" width="404" height="30" rx="12" fill="#0f172a" fill-opacity="0.9" />
+    <rect x="748" y="90" width="404" height="12" fill="#0f172a" fill-opacity="0.9" />
+    <line x1="748" y1="102" x2="1152" y2="102" stroke="#1e293b" stroke-width="1" />
+    <text x="766" y="91" fill="#94a3b8" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="11.5">
+      profile.config.ts
+    </text>
+    <text x="1116" y="91" fill="#38bdf8" font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" text-anchor="end">
+      TS 5.x
+    </text>
+
+    <g font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="12.5">
+      <text x="766" y="128" fill="#64748b">1</text>
+      <text x="790" y="128" fill="#c084fc">const <tspan fill="#38bdf8">mike</tspan> <tspan fill="#94a3b8">=</tspan> <tspan fill="#f8fafc">{</tspan></text>
+
+      <text x="766" y="152" fill="#64748b">2</text>
+      <text x="790" y="152" fill="#94a3b8">  handle: <tspan fill="#34d399">"mikeblackhat"</tspan>,</text>
+
+      <text x="766" y="176" fill="#64748b">3</text>
+      <text x="790" y="176" fill="#94a3b8">  studio: <tspan fill="#34d399">"ByteCraft Studio"</tspan>,</text>
+
+      <text x="766" y="200" fill="#64748b">4</text>
+      <text x="790" y="200" fill="#94a3b8">  focus:  [<tspan fill="#fbbf24">"Full-Stack"</tspan>, <tspan fill="#fbbf24">"AI"</tspan>, <tspan fill="#fbbf24">"XR"</tspan>],</text>
+
+      <text x="766" y="224" fill="#64748b">5</text>
+      <text x="790" y="224" fill="#94a3b8">  stack:  [<tspan fill="#38bdf8">"TS"</tspan>, <tspan fill="#38bdf8">"Next"</tspan>, <tspan fill="#38bdf8">"Three"</tspan>, <tspan fill="#38bdf8">"Py"</tspan>],</text>
+
+      <text x="766" y="248" fill="#64748b">6</text>
+      <text x="790" y="248" fill="#94a3b8">  status: <tspan fill="#22d3ee">"shipping_new_worlds"</tspan></text>
+
+      <text x="766" y="270" fill="#64748b">7</text>
+      <text x="790" y="270" fill="#f8fafc">};</text>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="url(#border-grad)" stroke-width="1.5" />
+</svg>
