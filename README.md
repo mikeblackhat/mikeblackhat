@@ -5,11 +5,6 @@
 <p align="center">
   <a href="https://x.com/Mikeblackhat_" title="X (@Mikeblackhat_)"><img src="./assets/icons/x.svg" alt="X" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@Mikeblackhat_" title="TikTok (@Mikeblackhat_)"><img src="./assets/icons/tiktok.svg" alt="TikTok" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.instagram.com/Mikeblackhat" title="Instagram (@Mikeblackhat)"><img src="./assets/icons/instagram.svg" alt="Instagram" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.facebook.com/Mikeblackhat" title="Facebook (Mikeblackhat)"><img src="./assets/icons/facebook.svg" alt="Facebook" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://xrbazaar.com/mikeblackhat" title="XR Bazaar Portfolio"><img src="./assets/icons/xrbazaar.svg" alt="XR Bazaar" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://github.com/mikeblackhat?tab=repositories" title="GitHub Repositories"><img src="./assets/icons/github.svg" alt="GitHub Repositories" width="44" height="44" /></a>
 </p>
-
-<p align="center">
-  <sub><strong>BlackHat Technologies</strong> · Perú 🇵🇪 · <a href="https://github.com/mikeblackhat?tab=repositories">87 Repos</a> · <a href="https://battlecats-web-omega.vercel.app">33+ Live Web Apps &amp; Games</a> · <a href="https://xrbazaar.com/mikeblackhat">XR Portfolio</a></sub>
-</p>
-
 </div>
 
 ---
