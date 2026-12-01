@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://xrbazaar.com/mikeblackhat">
-  <img src="./assets/banner.svg" alt="Mikeblackhat — Full-stack Dev | AI Creator | AR/VR | Cybersecurity" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Mikeblackhat — Full-stack Dev | AI Creator | AR/VR | Cybersecurity" width="100%" />
 </a>
 
 <br />
@@ -18,6 +18,12 @@
 <a href="https://xrbazaar.com/mikeblackhat" title="XR Bazaar Portfolio">
   <img src="./assets/icons/xrbazaar.svg" alt="XR Bazaar" width="44" height="44" />
 </a>
+
+<br />
+<br />
+
+<img src="https://img.shields.io/badge/Company-BlackHat%20Technologies-6366F1?style=for-the-badge" alt="BlackHat Technologies" />
+<img src="https://img.shields.io/badge/Location-Per%C3%BA-10B981?style=for-the-badge" alt="Perú" />
 
 </div>
 
