@@ -2,10 +2,13 @@
 
 <a href="https://xrbazaar.com/mikeblackhat"><img src="./assets/banner.svg?v=2" alt="Mikeblackhat — Full-stack Dev | AI Creator | AR/VR | Cybersecurity" width="100%" /></a>
 
-<br />
-<br />
+<p align="center">
+  <a href="https://x.com/Mikeblackhat_" title="X (@Mikeblackhat_)"><img src="./assets/icons/x.svg" alt="X" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@Mikeblackhat_" title="TikTok (@Mikeblackhat_)"><img src="./assets/icons/tiktok.svg" alt="TikTok" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://xrbazaar.com/mikeblackhat" title="XR Bazaar Portfolio"><img src="./assets/icons/xrbazaar.svg" alt="XR Bazaar" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://github.com/mikeblackhat?tab=repositories" title="GitHub Repositories"><img src="./assets/icons/github.svg" alt="GitHub Repositories" width="44" height="44" /></a>
+</p>
 
-<a href="https://x.com/Mikeblackhat_" title="X (@Mikeblackhat_)"><img src="./assets/icons/x.svg" alt="X" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@Mikeblackhat_" title="TikTok (@Mikeblackhat_)"><img src="./assets/icons/tiktok.svg" alt="TikTok" width="44" height="44" /></a>&nbsp;&nbsp;<a href="https://xrbazaar.com/mikeblackhat" title="XR Bazaar Portfolio"><img src="./assets/icons/xrbazaar.svg" alt="XR Bazaar" width="44" height="44" /></a>
+<p align="center">
+  <sub><strong>BlackHat Technologies</strong> · Perú 🇵🇪 · <a href="https://github.com/mikeblackhat?tab=repositories">87 Repos</a> · <a href="https://battlecats-web-omega.vercel.app">33+ Live Web Apps &amp; Games</a> · <a href="https://xrbazaar.com/mikeblackhat">XR Portfolio</a></sub>
+</p>
 
 </div>
 
