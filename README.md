@@ -7,14 +7,17 @@
 <br />
 <br />
 
-<a href="https://xrbazaar.com/mikeblackhat">
-  <img src="https://img.shields.io/badge/XR%20Portfolio-xrbazaar.com-0EA5E9?style=for-the-badge&logo=meta&logoColor=white" alt="XR Portfolio" />
+<a href="https://x.com/Mikeblackhat_" title="X (@Mikeblackhat_)">
+  <img src="./assets/icons/x.svg" alt="X" width="44" height="44" />
 </a>
-<a href="https://x.com/mikeblackhat">
-  <img src="https://img.shields.io/badge/X-@mikeblackhat-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+&nbsp;&nbsp;
+<a href="https://www.tiktok.com/@Mikeblackhat_" title="TikTok (@Mikeblackhat_)">
+  <img src="./assets/icons/tiktok.svg" alt="TikTok" width="44" height="44" />
 </a>
-<img src="https://img.shields.io/badge/Studio-ByteCraft%20Studio-6366F1?style=for-the-badge" alt="ByteCraft Studio" />
-<img src="https://img.shields.io/badge/Location-Per%C3%BA-10B981?style=for-the-badge" alt="Perú" />
+&nbsp;&nbsp;
+<a href="https://xrbazaar.com/mikeblackhat" title="XR Bazaar Portfolio">
+  <img src="./assets/icons/xrbazaar.svg" alt="XR Bazaar" width="44" height="44" />
+</a>
 
 </div>
 
@@ -22,7 +25,7 @@
 
 ### Hey, I'm Mike (`@mikeblackhat`) 👋
 
-I'm a **Full-Stack Developer, AI Creator, AR/VR Builder, and Cybersecurity enthusiast** based in **Perú**, building products and interactive experiences at **ByteCraft Studio**.
+I'm a **Full-Stack Developer, AI Creator, AR/VR Builder, and Cybersecurity enthusiast** based in **Perú**, building products and interactive experiences at **BlackHat Technologies**.
 
 <table>
   <tr>
@@ -87,5 +90,5 @@ I'm a **Full-Stack Developer, AI Creator, AR/VR Builder, and Cybersecurity enthu
 ---
 
 <div align="center">
-  <sub>Crafted with precision &amp; curiosity · <strong>ByteCraft Studio</strong> · Perú 🇵🇪</sub>
+  <sub>Crafted with precision &amp; curiosity · <strong>BlackHat Technologies</strong> · Perú 🇵🇪</sub>
 </div>

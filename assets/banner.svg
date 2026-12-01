@@ -58,7 +58,7 @@
 
     <!-- Terminal path -->
     <text x="90" y="28" fill="#64748b" font-family="'SF Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" letter-spacing="0.4">
-      mikeblackhat<tspan fill="#38bdf8">@</tspan>bytecraft<tspan fill="#475569">:</tspan><tspan fill="#94a3b8">~/profile</tspan>
+      mikeblackhat<tspan fill="#38bdf8">@</tspan>blackhat-tech<tspan fill="#475569">:</tspan><tspan fill="#94a3b8">~/profile</tspan>
     </text>
 
     <!-- Status pill -->
@@ -89,21 +89,21 @@
 
     <!-- Bottom highlight chips -->
     <g font-family="'SF Mono', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">
-      <rect x="52" y="236" width="158" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <rect x="52" y="236" width="204" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
       <circle cx="69" cy="252" r="3.5" fill="#38bdf8" />
-      <text x="81" y="256" fill="#e2e8f0">ByteCraft Studio</text>
+      <text x="81" y="256" fill="#e2e8f0">BlackHat Technologies</text>
 
-      <rect x="220" y="236" width="144" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <circle cx="237" cy="252" r="3.5" fill="#22d3ee" />
-      <text x="249" y="256" fill="#e2e8f0">WebGL &amp; HTML5</text>
+      <rect x="266" y="236" width="142" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="283" cy="252" r="3.5" fill="#22d3ee" />
+      <text x="295" y="256" fill="#e2e8f0">WebGL &amp; HTML5</text>
 
-      <rect x="374" y="236" width="166" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <circle cx="391" cy="252" r="3.5" fill="#818cf8" />
-      <text x="403" y="256" fill="#e2e8f0">AR / Effect House</text>
+      <rect x="418" y="236" width="164" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="435" cy="252" r="3.5" fill="#818cf8" />
+      <text x="447" y="256" fill="#e2e8f0">AR / Effect House</text>
 
-      <rect x="550" y="236" width="140" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <circle cx="567" cy="252" r="3.5" fill="#10b981" />
-      <text x="579" y="256" fill="#e2e8f0">AI &amp; Security</text>
+      <rect x="592" y="236" width="138" height="32" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="609" cy="252" r="3.5" fill="#10b981" />
+      <text x="621" y="256" fill="#e2e8f0">AI &amp; Security</text>
     </g>
 
     <!-- Right Code Card -->
@@ -126,7 +126,7 @@
       <text x="790" y="152" fill="#94a3b8">  handle: <tspan fill="#34d399">"mikeblackhat"</tspan>,</text>
 
       <text x="766" y="176" fill="#64748b">3</text>
-      <text x="790" y="176" fill="#94a3b8">  studio: <tspan fill="#34d399">"ByteCraft Studio"</tspan>,</text>
+      <text x="790" y="176" fill="#94a3b8">  studio: <tspan fill="#34d399">"BlackHat Technologies"</tspan>,</text>
 
       <text x="766" y="200" fill="#64748b">4</text>
       <text x="790" y="200" fill="#94a3b8">  focus:  [<tspan fill="#fbbf24">"Full-Stack"</tspan>, <tspan fill="#fbbf24">"AI"</tspan>, <tspan fill="#fbbf24">"XR"</tspan>],</text>
